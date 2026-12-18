@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"All 160 rows grouped, churn rates between 0 and 1","tenure rows=160, ticket rows=160, rates between 0 and 1=True",PASS,"output/churn_by_tenure.csv, output/churn_by_tickets.csv"
+T02,Missing or empty input,ValueError: empty input,ValueError: empty input,PASS,notebook output
+T03,Constraint violation (churn = 2),ValueError: churn must be 0 or 1,ValueError: churn must be 0 or 1,PASS,notebook output
